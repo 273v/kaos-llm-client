@@ -266,7 +266,7 @@ class _AzureAuthMixin:
         if self._has_aad_auth():
             self._resolved_ad_token = await self._resolve_ad_token_async()
         try:
-            return await super().request_async(*args, **kwargs)  # ty: ignore[unresolved-attribute]
+            return await super().request_async(*args, **kwargs)  # ty: ignore[missing-attribute]
         finally:
             self._resolved_ad_token = None
 
@@ -282,7 +282,7 @@ class _AzureAuthMixin:
         if self._has_aad_auth():
             self._resolved_ad_token = await self._resolve_ad_token_async()
         try:
-            async for chunk in super().request_stream_async(  # ty: ignore[unresolved-attribute]
+            async for chunk in super().request_stream_async(  # ty: ignore[missing-attribute]
                 messages,
                 tools=tools,
                 tool_choice=tool_choice,
