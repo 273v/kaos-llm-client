@@ -40,7 +40,7 @@ class WrapperClient(BaseProviderClient):
         )
 
     @property
-    def _provider_name(self) -> str:  # type: ignore[override]
+    def _provider_name(self) -> str:  # ty: ignore[incompatible-property-override]  # read-only by design
         return self._wrapped._provider_name
 
     # --- Delegate request methods ---

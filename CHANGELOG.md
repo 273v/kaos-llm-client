@@ -8,6 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Dependencies
+
+- Lockfile security refresh: certifi 2026.11.20, pyjwt 2.15.1, urllib3 2.8.1.
+
 ## [0.1.11] — 2026-09-23
 
 ### Fixed
